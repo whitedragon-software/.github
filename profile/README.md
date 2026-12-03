@@ -3,7 +3,7 @@
 # WhiteDragon Software
 
 Minimal software for the open web.
-Built on Cloudflare Workers and Node.js. Few dependencies, no build step, small enough to read in full.
+Built on Cloudflare Workers, Node.js and Go. Few dependencies, no build step, small enough to read in full.
 
 [Website](https://whitedragon.software) | [GitHub](https://github.com/whitedragon-software) | [DEV](https://dev.to/whitedragon)
 
@@ -17,16 +17,9 @@ Built on Cloudflare Workers and Node.js. Few dependencies, no build step, small 
 |---|---|---|
 | [**relay**](https://github.com/whitedragon-software/relay) | Single-file Cloudflare Worker that forwards and rewrites web pages through a domain you control | Active |
 | [**daybreak**](https://github.com/whitedragon-software/daybreak) | Minimal multi-tab desktop browser built on Electron | Active |
-| [**webcore**](https://github.com/whitedragon-software/webcore) | Chat assistant running entirely on Cloudflare Workers AI, no separate backend | Active |
+| [**twilight**](https://github.com/whitedragon-software/twilight) | Portable, single-binary Cloudflare WARP tunnel client written in Go | Active |
 | [**outbox**](https://github.com/whitedragon-software/outbox) | Single-file Cloudflare Worker that sends email through Resend from your own domain | Active |
-| [**whitedragon-authenticator**](https://github.com/whitedragon-software/whitedragon-authenticator) | Local-only TOTP authenticator in a single HTML file, with no server or account | Active |
-
-## Licenses
-
-| License | Description |
-|---|---|
-| [**WD-NCL**](https://github.com/whitedragon-software/WD-NCL) v1.0 | Non-commercial open-source license |
-| [**WD-SAL**](https://github.com/whitedragon-software/WD-SAL) v1.0 | Source-available license with a patent grant |
+| [**webcore**](https://github.com/whitedragon-software/webcore) | Chat assistant running entirely on Cloudflare Workers AI, no separate backend | Active |
 
 ## Contact
 
